@@ -1,5 +1,5 @@
 .card{ width: 450px; background-color: green;
-    color: white;padding: 20px;}
+    color: white;padding: 20px;border-radius: 12px;}
 label,
 input,
 button {
