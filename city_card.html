@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <title>ქალაქის ბარათი</title>
+    <link rel="stylesheet" href="city_card.css">
+</head>
+<body>
+<section class="card">
+    <h2>ქალაქის ინფორმაცია</h2>
+    <p id="info"></p>
+    <p id="country"></p>
+    <form method="get">
+    <label for="visitor">შენი სახელი:</label>
+    <input placeholder="მაგ: ნინო" type="text" id="visitor" name="visitor" required>
+        <label for="email">ელფოსტა:</label>
+        <input placeholder="მაგ: nino@example.com" type="email" id="email" name="email" required>
+    <button type="submit">გაგზავნა</button>
+</form>
+    <p id="greeting"></p>
+</section>
+<script src="city_card.js"></script>
+</body>
+</html>

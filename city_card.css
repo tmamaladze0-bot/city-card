@@ -1,0 +1,16 @@
+.card{ width: 400px; background-color: green;
+    color: white;padding: 20px;}
+label,
+input,
+button {
+    display: block;
+    margin-top: 10px;
+}
+button{
+    background-color: blue ;
+    color: white;
+    padding: 10px;
+}
+button:hover{
+    background-color: #008006;
+}
